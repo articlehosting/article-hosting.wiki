@@ -58,7 +58,7 @@ services:
 Run ```docker-compose up``` for that file, create S3 buckets for minio image (if not exists), upload zip files (ijm-202.zip file uploaded by default), push sqs events to handle zip files, go to article hosting to check the result!
 
 1. Go to folder with ```docker-compose.yaml``` file which we created before, and run ```docker-compose up```
-2. Open in browser http:localhost:9000, login (test, password) and check if buckets exists. By default should be created
+2. Open in browser http://localhost:9000, login (test, password) and check if buckets exists. By default should be created
 * ```hive-article-hosting-storage--curie```, should have ```articles``` folder where stored article's files (images, pdfs etc.) under article's publisherId identifier. Example ```articles/00202/ijm-00202.pdf```
 * ```hive-article-hosting-import--curie```, bucket with zip sources, there should be present ```ijm-202.zip``` under ```ijm/ijm-00202.zip``` path in the bucket
 * ```hive-article-hosting-archive--curie```, to archive processed zip files
