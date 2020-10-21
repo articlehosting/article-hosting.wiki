@@ -9,6 +9,10 @@ services:
     ports:
       - 9324:9324
       - 9325:9325
+  ses:
+    image: "jdelibas/aws-ses-local"
+    ports:
+      - 9001:9001
   minio:
     image: minio/minio
     command: ["server", "/data"]
