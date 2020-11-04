@@ -5,10 +5,11 @@ version: "3"
 
 services:
   sqs:
-    image: "roribio16/alpine-sqs"
+    image: graze/sqs-local
     ports:
       - 9324:9324
-      - 9325:9325
+    volumes:
+      - ./article-hosting-importer/elasticmq.conf:/elasticmq.conf
   ses:
     image: "jdelibas/aws-ses-local"
     ports:
