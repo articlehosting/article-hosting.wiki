@@ -59,6 +59,16 @@ services:
       PROCESSOR_FALLBACK: Java2dProcessor
       OVERLAYS_STRATEGY: BasicStrategy
 ```
+*note:* if you have another structure of ./article-hosting-importer/elasticmq.conf, so create then near docker-compose.yaml *elasticmq.conf* file and put that contents:
+```
+queues {
+    default {
+        defaultVisibilityTimeout = 10 seconds
+        delay = 5 seconds
+        receiveMessageWait = 0 seconds
+    }
+}
+```
 
 Run ```docker-compose up``` for that file, create S3 buckets for minio image (if not exists), upload zip files (ijm-202.zip file uploaded by default), push sqs events to handle zip files, go to article hosting to check the result!
 
