@@ -69,6 +69,7 @@ queues {
     }
 }
 ```
+Btw, you can pointing services directly to aws, in that case you don't need for the docker-compose, everything what you need its just to set correct env variables at .env file.
 
 Run ```docker-compose up``` for that file, create S3 buckets for minio image (if not exists), upload zip files (ijm-202.zip file uploaded by default), push sqs events to handle zip files, go to article hosting to check the result!
 
